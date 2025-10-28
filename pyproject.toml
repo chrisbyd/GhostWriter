@@ -1,0 +1,30 @@
+[project]
+name = "ghostwriter"
+version = "0.1.0"
+description = "GhostWriter: 与代码库对话并生成补丁建议的 LLM Agent 工具"
+readme = "README.md"
+authors = [
+  { name = "chris", email = "chenyongbiao0319@gmail.com" }
+]
+license = { text = "Apache-2.0" }
+requires-python = ">=3.8"
+dependencies = [
+  "openai>=0.27.0",
+  "langchain>=1.0.0",       # 根据你安装的版本调整
+  "sentence-transformers>=2.2.2",
+  "faiss-cpu>=1.7.4",
+  "gitpython>=3.1.30",
+  "click>=8.1.0",
+  "numpy>=1.24.0",
+  "tqdm>=4.65.0",
+  "langchain_community>=0.4",
+  "dashscope>=1.24.7"
+
+]
+
+[tool.poetry.scripts]
+ghostwriter = "ghostwriter.cli:cli"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

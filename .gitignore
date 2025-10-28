@@ -1,0 +1,5 @@
+gw/
+__pycache__
+*.pyc
+.gw/
+.idea/
